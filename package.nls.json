@@ -1,0 +1,5 @@
+{
+  "extension.displayName": "New Untitled File Button",
+  "extension.description": "Add a + button to the editor title bar to create a new untitled file.",
+  "command.newFile.title": "New Untitled File"
+}

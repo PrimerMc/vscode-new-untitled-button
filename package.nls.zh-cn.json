@@ -1,0 +1,5 @@
+{
+  "extension.displayName": "新建文件按钮",
+  "extension.description": "在编辑器标题栏添加 + 按钮，用于新建未命名文件。",
+  "command.newFile.title": "新建未命名文件"
+}
