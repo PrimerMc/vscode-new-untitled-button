@@ -10,4 +10,4 @@ The new file is not written to disk until you save it. In a Remote - SSH window,
 
 In VS Code, run **Extensions: Install from VSIX...** from the Command Palette and select the downloaded `.vsix` file.
 
-![new-untitled-button](./.image/new-untitled-button.jpg)
+![New Untitled File Button](https://raw.githubusercontent.com/PrimerMc/vscode-new-untitled-button/main/.image/new-untitled-button.jpg)

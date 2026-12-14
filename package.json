@@ -2,7 +2,7 @@
   "name": "new-untitled-button",
   "displayName": "%extension.displayName%",
   "description": "%extension.description%",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "publisher": "mack-ma",
   "engines": {
     "vscode": "^1.85.0"
